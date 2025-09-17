@@ -1,0 +1,12 @@
+[package]
+name = "SFBot"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+rand = "0.8"
+sf-api = { path = "C:/Users/notfo/Desktop/Personal/SFBot/sf-api"}
+tokio = { version = "1", features = ["full"] }
+
+[features]
+sso = []
